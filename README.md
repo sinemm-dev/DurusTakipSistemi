@@ -9,7 +9,7 @@ Bu proje, Google **MediaPipe BlazePose** ve **OpenCV** kullanarak hem canlı web
 ## Özellikler
 - **Tam Vücut İskelet Çizimi:** Sağ ve sol vücut eklemlerini ayırt eden renkli işaretçiler ve beyaz bağlantı çizgileri ile görselleştirme.
 - **Odak Eklem Takibi:** Tüm iskelet çizilirken yalnızca sağ omuz (`RIGHT_SHOULDER`) koordinatlarının terminale basılması.
-- **Çift Çalışma Modu:** Canlı kamera (`blazepose_webcam.py`) ve tekil fotoğraf (`blazepose_image.py`) desteği.
+- **Çift Çalışma Modu:** Canlı kamera (`deneme.py`) desteği.
 
 ## Kurulum
 
@@ -26,18 +26,12 @@ Bu proje, Google **MediaPipe BlazePose** ve **OpenCV** kullanarak hem canlı web
 
 ## Kullanım
 
-### 1. Canlı Webcam Üzerinden Çalıştırma
+### Canlı Webcam Üzerinden Çalıştırma
 ```bash
 python blazepose_webcam.py
 ```
 *Çıkmak için görüntü penceresi aktifken `q` veya `ESC` tuşuna basın.*
 
-### 2. Görsel Üzerinden Çalıştırma
-Proje dizinine `ornek_foto.jpg` adında bir görsel ekleyin (veya `blazepose_image.py` içerisindeki dosya yolunu güncelleyin) ve çalıştırın:
-```bash
-python blazepose_image.py
-```
-*İşlenen görsel `sonuc_blazepose.jpg` olarak proje dizinine kaydedilir.*
 
 ## Kullanılan Teknolojiler
 - Python 3.9+
