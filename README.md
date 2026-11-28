@@ -2,6 +2,10 @@
 
 Bu proje, Google **MediaPipe BlazePose** ve **OpenCV** kullanarak hem canlı webcam akışı hem de statik görseller üzerinden 33 eklem noktalı tam vücut iskeleti tespiti yapar ve hedef eklem olarak belirlenen **Sağ Omuz (Landmark ID: 12)** noktasının 3B normalize (`X, Y, Z`) ve piksel koordinatlarını terminale anlık olarak yazdırır.
 
+## Örnek Çıktı
+
+![BlazePose Vücut Duruşu ve Sağ Omuz Tespiti](sonuc_blazepose.jpg)
+
 ## Özellikler
 - **Tam Vücut İskelet Çizimi:** Sağ ve sol vücut eklemlerini ayırt eden renkli işaretçiler ve beyaz bağlantı çizgileri ile görselleştirme.
 - **Odak Eklem Takibi:** Tüm iskelet çizilirken yalnızca sağ omuz (`RIGHT_SHOULDER`) koordinatlarının terminale basılması.
@@ -11,8 +15,8 @@ Bu proje, Google **MediaPipe BlazePose** ve **OpenCV** kullanarak hem canlı web
 
 1. Depoyu klonlayın:
    ```bash
-   git clone [https://github.com/kullanici-adiniz/repo-adiniz.git](https://github.com/kullanici-adiniz/repo-adiniz.git)
-   cd repo-adiniz
+   git clone [https://github.com/sinemm-dev/DurusTakipSistemi.git](https://github.com/sinemm-dev/DurusTakipSistemi.git)
+   cd DurusTakipSistemi
    ```
 
 2. Gerekli bağımlılıkları yükleyin:
