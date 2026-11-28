@@ -28,7 +28,7 @@ Bu proje, Google **MediaPipe BlazePose** ve **OpenCV** kullanarak hem canlı web
 
 ### Canlı Webcam Üzerinden Çalıştırma
 ```bash
-python blazepose_webcam.py
+python deneme.py
 ```
 *Çıkmak için görüntü penceresi aktifken `q` veya `ESC` tuşuna basın.*
 
